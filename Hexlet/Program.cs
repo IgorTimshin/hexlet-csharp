@@ -1,3 +1,4 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, Hexlet!");
-//Console.ReadLine();
+﻿using Hexlet;
+
+Console.WriteLine(Greeting.GetMessage());
+Console.ReadLine();
